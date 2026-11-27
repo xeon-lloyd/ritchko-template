@@ -7,4 +7,7 @@
 @use "layout";
 @use "util";
 @use "modal";
-@use "responsive";
+
+:root {
+    font-size: 18px;
+}
